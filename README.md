@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Subhasis Nanda 👋
 
-<!--
-**Subhasis0007/Subhasis0007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Multi-Cloud DevOps Engineer (Azure + AWS) | SRE | AZ-400 Certified
 
-Here are some ideas to get you started:
+Azure Integration & .NET engineer building multi-cloud DevOps depth across **Microsoft Azure** (production) and **AWS** (hands-on labs/projects). I automate cloud platforms with CI/CD, Infrastructure as Code, containers, GitOps and observability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Bengaluru, India · 💼 Developer – Enterprise Integration @ Johnson Controls · 🔗 [LinkedIn](https://www.linkedin.com/in/subhasis-n-278524190)
+
+## 🚀 Featured DevOps Projects
+
+| Project | What it demonstrates |
+|---|---|
+| [Azure DevOps Capstone](https://github.com/Subhasis0007/azure-devops-capstone) | Orders API on AKS · Docker · Terraform · Helm · GitHub Actions / Azure DevOps CI/CD · Argo CD GitOps · Prometheus/Grafana |
+| [Azure Platform Engineering Lab](https://github.com/Subhasis0007/azure-platform-engineering-lab) | SRE microservices platform · Kustomize · Terraform modules · SLO alerts · runbooks · supply-chain security |
+| [Azure GitOps Platform](https://github.com/Subhasis0007/azure-gitops-platform) | Argo CD ApplicationSets · Argo Rollouts canary · Kyverno policy-as-code · private AKS hub-spoke · Velero DR |
+
+## 🛠️ Tech Stack
+
+**Cloud:** Microsoft Azure · AWS (EC2, S3, IAM, VPC, EKS, Lambda, CloudWatch)
+**DevOps:** Azure DevOps · GitHub Actions · CI/CD · Terraform · Bicep · Docker · Kubernetes (AKS/EKS) · Helm · Argo CD · Linux · Bash
+**SRE / Observability:** Azure Monitor · Application Insights · Log Analytics · Prometheus · Grafana · SLOs · incident troubleshooting
+**Azure Integration:** API Management · Logic Apps · Azure Functions · Service Bus · Event Grid · Data Factory
+**Languages:** C# · .NET · Python · YAML · HCL
+
+## 🏅 Certifications
+
+- Microsoft Certified: DevOps Engineer Expert (AZ-400)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: Azure AI Engineer Associate (AI-102)
+- Microsoft Certified: Fabric Data Engineer Associate (DP-700)
+- Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)
+
+## 🎯 Currently
+
+- Deepening Kubernetes, GitOps and SRE practices through hands-on platform projects
+- Open to connecting with DevOps, SRE, platform engineering and Azure cloud folks
+
+⭐ Star a project if you find it useful — feedback and issues are welcome!
