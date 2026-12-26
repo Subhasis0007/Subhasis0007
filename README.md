@@ -29,6 +29,7 @@ Azure Integration & .NET engineer building multi-cloud DevOps depth across **Mic
 - Microsoft Certified: Azure AI Engineer Associate (AI-102)
 - Microsoft Certified: Fabric Data Engineer Associate (DP-700)
 - Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)
+- Microsoft Certified: Machine Learning Operations Engineer Associate (AI-300)
 
 ## 🎯 Currently
 
