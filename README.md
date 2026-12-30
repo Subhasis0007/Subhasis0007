@@ -18,6 +18,8 @@ Azure Integration & .NET engineer building multi-cloud DevOps depth across **Mic
 
 - ✅ **Merged:** [floci-io/floci #13003](https://github.com/floci-io/floci/pull/13003) — Fixed ECS state reset leaving stale task and container-instance records behind, which could resurface when a cluster was recreated with the same name. Added regression and AWS SDK/HTTP integration coverage; **23 focused tests passed**. Merged 30 Dec 2026.
 - ✅ **Merged:** [floci-io/floci #13004](https://github.com/floci-io/floci/pull/13004) — API Gateway now rejects unknown `UpdateStage` method-setting paths, matching AWS failure behavior instead of silently accepting invalid configuration. Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13018](https://github.com/floci-io/floci/pull/13018) — S3 Tables `ListTableBuckets` and `ListNamespaces` now honor page sizes and continuation tokens with AWS-compatible validation; **63/63 focused tests passed**. Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13046](https://github.com/floci-io/floci/pull/13046) — SNS `Subscribe` and `SetSubscriptionAttributes` now reject unrecognized subscription filter match types instead of silently discarding messages; **228/228 focused tests passed**. Merged 30 Dec 2026.
 
 ## 🛠️ Tech Stack
 
