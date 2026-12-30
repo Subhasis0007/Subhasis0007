@@ -1,48 +1,46 @@
 # Hi, I'm Subhasis Nanda 👋
 
-**Multi-Cloud DevOps Engineer (Azure + AWS) | SRE | Azure DevOps · Kubernetes · Docker · Terraform · CI/CD**
+**Multi-Cloud DevOps Engineer (Azure + AWS) | SRE | Azure DevOps, Kubernetes, Docker, Terraform, CI/CD**
 
-📍 Bengaluru, India · 🎓 Microsoft Certified: **DevOps Engineer Expert (AZ-400)** · 🔗 [LinkedIn](https://www.linkedin.com/in/subhasis-n-278524190/)
+📍 Bengaluru, India · 🎓 Microsoft Certified: DevOps Engineer Expert (AZ-400) · 🔗 [LinkedIn](https://www.linkedin.com/in/subhasis-n-278524190/)
 
 ---
 
 ## 🚀 About Me
 
-- ☁️ Production experience building and automating cloud platforms on **Microsoft Azure**, with **AWS** hands-on labs/projects (EC2, S3, IAM, VPC, EKS, Lambda, CloudWatch)
-- 🔧 CI/CD with **Azure DevOps YAML Pipelines** and **GitHub Actions**; IaC with **Terraform** and **Bicep**
-- 📦 Containers & orchestration: **Docker, Kubernetes, AKS, Helm**
-- 🔌 Azure Integration: **APIM, Logic Apps, Azure Functions, Service Bus, Event Grid, Data Factory, REST APIs, C#/.NET**
-- 📈 SRE focus: observability (**Azure Monitor, Application Insights, Log Analytics**), reliability, incident troubleshooting, and automation to reduce manual operations
-
----
-
-## 🌊 Open Source — Floci (floci-io/floci)
-
-Contributing to [Floci](https://github.com/floci-io/floci), the open-source local AWS emulator:
-
-- ✅ **Merged:** [floci-io/floci #13003](https://github.com/floci-io/floci/pull/13003) — ECS `reset` now clears stale task and container instance records, so deleted tasks don't resurface when a cluster is recreated with the same name. Merged 30 Dec 2026.
-- ✅ **Merged:** [floci-io/floci #13004](https://github.com/floci-io/floci/pull/13004) — API Gateway `UpdateStage` now rejects unknown method setting paths with an AWS-compatible `BadRequestException` instead of silently accepting invalid configuration. Merged 30 Dec 2026.
-- ✅ **Merged:** [floci-io/floci #13018](https://github.com/floci-io/floci/pull/13018) — S3 Tables `ListTableBuckets` and `ListNamespaces` now support pagination with page sizes and continuation tokens; **63/63 focused tests passed**. Merged 30 Dec 2026.
-- ✅ **Merged:** [floci-io/floci #13046](https://github.com/floci-io/floci/pull/13046) — SNS `Subscribe` and `SetSubscriptionAttributes` now reject unrecognized subscription filter match types instead of silently discarding messages; **228/228 focused tests passed**. Merged 30 Dec 2026.
-- ✅ **Merged:** [floci-io/floci #13081](https://github.com/floci-io/floci/pull/13081) — Lambda `CreateAlias` and `UpdateAlias` now validate weighted alias version compatibility, rejecting incompatible published versions before changing alias state; **324 focused tests passed**. Merged 30 Dec 2026.
-
----
+- ☁️ Production background in **Microsoft Azure**, Azure Integration and .NET enterprise integration
+- 🔧 I build and automate cloud platforms with **CI/CD, Infrastructure as Code, containers and observability**
+- 🧩 Azure Integration: **APIM, Logic Apps, Azure Functions, Service Bus, Event Grid, Azure Data Factory, REST APIs, C#/.NET**
+- 📈 SRE focus: reliability, monitoring & alerting, incident troubleshooting, automation, availability
+- 🎯 Open to: DevOps Engineer, Azure DevOps Engineer, Multi-Cloud DevOps Engineer, SRE, Cloud Engineer, Platform Engineer
+- ⏳ Notice period: **30 days**
 
 ## 🛠️ Tech Stack
 
-**Cloud:** Azure · AWS
-**CI/CD & IaC:** Azure DevOps · GitHub Actions · Terraform · Bicep
-**Containers:** Docker · Kubernetes · AKS · EKS · Helm
-**Scripting & Code:** Bash · C# · .NET · Git · Linux
-**Integration:** APIM · Logic Apps · Functions · Service Bus · Event Grid · ADF
-**Observability:** Azure Monitor · Application Insights · Log Analytics · CloudWatch
+**Azure:** Azure DevOps, YAML Pipelines, AKS, Azure Monitor, Application Insights, Log Analytics, Azure Security  
+**DevOps:** GitHub Actions, Terraform, Bicep, Docker, Kubernetes, Helm, Linux, Bash, Git  
+**AWS (hands-on labs/projects):** EC2, S3, IAM, VPC, EKS, Lambda, CloudWatch, Terraform AWS Provider
+
+## 🌱 Open Source — Floci (6 merged PRs)
+
+- ✅ **Merged:** [floci-io/floci #13003](https://github.com/floci-io/floci/pull/13003) — ECS reset clears stale task/container-instance records so they don't resurrect after reset. Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13004](https://github.com/floci-io/floci/pull/13004) — API Gateway UpdateStage input validation & PATCH support. Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13018](https://github.com/floci-io/floci/pull/13018) — S3 Tables ListTableBuckets/ListNamespaces pagination (63/63 tests). Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13046](https://github.com/floci-io/floci/pull/13046) — SNS subscription filter policy match-type validation (228/228 tests). Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13081](https://github.com/floci-io/floci/pull/13081) — Lambda weighted alias version compatibility validation; CreateAlias and UpdateAlias now reject incompatible weighted versions, with regression tests (**324 tests** in the focused Lambda suites). Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13108](https://github.com/floci-io/floci/pull/13108) — Redshift Serverless snapshots now return indefinite retention as `snapshotRetentionPeriod: -1` instead of omitting it, preventing Terraform drift; **128 focused tests passed**. Merged 30 Dec 2026.
 
 ---
 
-## 🔭 Currently
+## 📌 Featured Projects
 
-- 🎯 Open to **DevOps / SRE / Platform Engineering / Azure Cloud** roles
-- 🌱 Deepening AWS and Kubernetes expertise
-- 🤝 Contributing to open source
+- **Azure DevOps Capstone — Orders API on AKS**
+- **Azure GitOps Platform — Multi-Environment Progressive Delivery**
+- **Azure Platform Engineering Lab — SRE Microservices Platform**
 
-📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/subhasis-n-278524190/)
+---
+
+## 📫 Reach Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/subhasis-n-278524190/
+- 🐙 GitHub: https://github.com/Subhasis0007
