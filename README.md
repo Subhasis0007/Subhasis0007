@@ -14,6 +14,10 @@ Azure Integration & .NET engineer building multi-cloud DevOps depth across **Mic
 | [Azure Platform Engineering Lab](https://github.com/Subhasis0007/azure-platform-engineering-lab) | SRE microservices platform · Kustomize · Terraform modules · SLO alerts · runbooks · supply-chain security |
 | [Azure GitOps Platform](https://github.com/Subhasis0007/azure-gitops-platform) | Argo CD ApplicationSets · Argo Rollouts canary · Kyverno policy-as-code · private AKS hub-spoke · Velero DR |
 
+## 🌱 Open Source Contributions
+
+- ✅ **Merged:** [floci-io/floci #13003](https://github.com/floci-io/floci/pull/13003) — Fixed ECS state reset leaving stale task and container-instance records behind, which could resurface when a cluster was recreated with the same name. Added regression and AWS SDK/HTTP integration coverage; **23 focused tests passed**. Merged 30 Dec 2026.
+
 ## 🛠️ Tech Stack
 
 **Cloud:** Microsoft Azure · AWS (EC2, S3, IAM, VPC, EKS, Lambda, CloudWatch)
