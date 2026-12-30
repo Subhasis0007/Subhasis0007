@@ -21,7 +21,7 @@
 **DevOps:** GitHub Actions, Terraform, Bicep, Docker, Kubernetes, Helm, Linux, Bash, Git  
 **AWS (hands-on labs/projects):** EC2, S3, IAM, VPC, EKS, Lambda, CloudWatch, Terraform AWS Provider
 
-## 🌱 Open Source — Floci (6 merged PRs)
+## 🌱 Open Source — Floci (8 merged PRs)
 
 - ✅ **Merged:** [floci-io/floci #13003](https://github.com/floci-io/floci/pull/13003) — ECS reset clears stale task/container-instance records so they don't resurrect after reset. Merged 30 Dec 2026.
 - ✅ **Merged:** [floci-io/floci #13004](https://github.com/floci-io/floci/pull/13004) — API Gateway UpdateStage input validation & PATCH support. Merged 30 Dec 2026.
@@ -29,6 +29,8 @@
 - ✅ **Merged:** [floci-io/floci #13046](https://github.com/floci-io/floci/pull/13046) — SNS subscription filter policy match-type validation (228/228 tests). Merged 30 Dec 2026.
 - ✅ **Merged:** [floci-io/floci #13081](https://github.com/floci-io/floci/pull/13081) — Lambda weighted alias version compatibility validation; CreateAlias and UpdateAlias now reject incompatible weighted versions, with regression tests (**324 tests** in the focused Lambda suites). Merged 30 Dec 2026.
 - ✅ **Merged:** [floci-io/floci #13108](https://github.com/floci-io/floci/pull/13108) — Redshift Serverless snapshots now return indefinite retention as `snapshotRetentionPeriod: -1` instead of omitting it, preventing Terraform drift; **128 focused tests passed**. Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13112](https://github.com/floci-io/floci/pull/13112) — Lambda weighted alias dead-letter targets reuse `nonBlank`; empty/whitespace-only stored targets are treated as unconfigured. Merged 30 Dec 2026.
+- ✅ **Merged:** [floci-io/floci #13120](https://github.com/floci-io/floci/pull/13120) — Redshift Data API retained sessions accept the workgroup name and exact ARN without re-resolving the target (**75 focused tests passed**). Merged 30 Dec 2026.
 
 ---
 
