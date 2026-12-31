@@ -35,9 +35,9 @@
 
 ## 📌 Featured Projects
 
-- **Azure DevOps Capstone — Orders API on AKS**
-- **Azure GitOps Platform — Multi-Environment Progressive Delivery**
-- **Azure Platform Engineering Lab — SRE Microservices Platform**
+- [**Azure DevOps Capstone — Orders API on AKS**](https://github.com/Subhasis0007/azure-devops-capstone)
+- [**Azure GitOps Platform — Multi-Environment Progressive Delivery**](https://github.com/Subhasis0007/azure-gitops-platform)
+- [**Azure Platform Engineering Lab — SRE Microservices Platform**](https://github.com/Subhasis0007/azure-platform-engineering-lab)
 
 ## 📫 Reach Me
 
