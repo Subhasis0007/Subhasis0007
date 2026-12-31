@@ -45,3 +45,7 @@ Contributing to [floci-io/floci](https://github.com/floci-io/floci), a local AWS
 ---
 
 💬 Always happy to talk DevOps, cloud platforms and open source.
+
+## Open-source highlights
+- 11 merged PRs to floci-io/floci (latest #13163); GitHub Pull Shark Bronze and Developer Program member.
+- Open PRs (not merged): Longhorn #2210 and Floci CodeDeploy #13200.
