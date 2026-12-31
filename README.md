@@ -16,21 +16,22 @@ Production background in Microsoft Azure, Azure Integration and .NET enterprise 
 
 **Languages / OS:** PowerShell · Bash · Python · YAML · Linux · Windows Server
 
-## 🌱 Open Source — Floci (11 merged PRs)
+## 🌱 Open Source — Floci (12 merged PRs)
 
 Contributing to [floci-io/floci](https://github.com/floci-io/floci), a local AWS emulator. Merged work includes:
 
-- [#13003](https://github.com/floci-io/floci/pull/13003) SQS JSON protocol — `MessageGroupId`/`MessageDeduplicationId` on `SendMessage`/`SendMessageBatch`
-- [#13004](https://github.com/floci-io/floci/pull/13004) ECS — `taskRoleArn` / `executionRoleArn` returned from `DescribeTaskDefinition`
-- [#13018](https://github.com/floci-io/floci/pull/13018) RDS Proxy — `DescribeDBProxies`, `DescribeDBProxyTargets` and related APIs
-- [#13046](https://github.com/floci-io/floci/pull/13046) S3 Object Lambda — Access Points and `WriteGetObjectResponse`
-- [#13081](https://github.com/floci-io/floci/pull/13081) SSM — `DescribeParameters` advanced parameter filtering
-- [#13108](https://github.com/floci-io/floci/pull/13108) Elastic Beanstalk — application versions and configuration templates
-- [#13112](https://github.com/floci-io/floci/pull/13112) Amazon MQ — `DescribeBroker` / `ListBrokers`
-- [#13120](https://github.com/floci-io/floci/pull/13120) ElastiCache Serverless — `DescribeServerlessCaches`
-- [#13146](https://github.com/floci-io/floci/pull/13146) RDS PostgreSQL logical replication — `wal_level=logical` accepted
-- [#13179](https://github.com/floci-io/floci/pull/13179) Redshift CSV `COPY` — `IGNOREHEADER`/`HEADER` skip logical CSV records, not physical lines (docs)
-- [#13163](https://github.com/floci-io/floci/pull/13163) Redshift Data API — user-created serverless databases can now be used
+- [#13003](https://github.com/floci-io/floci/pull/13003) ECS — clear task and container instance records on reset
+- [#13004](https://github.com/floci-io/floci/pull/13004) API Gateway — reject unknown `UpdateStage` method setting paths
+- [#13018](https://github.com/floci-io/floci/pull/13018) S3 Tables — paginate `ListTableBuckets` and `ListNamespaces`
+- [#13046](https://github.com/floci-io/floci/pull/13046) SNS — reject unrecognized subscription filter match types
+- [#13081](https://github.com/floci-io/floci/pull/13081) Lambda — validate compatibility of weighted alias versions
+- [#13108](https://github.com/floci-io/floci/pull/13108) Redshift Serverless — return indefinite snapshot retention as -1
+- [#13112](https://github.com/floci-io/floci/pull/13112) Lambda — reuse nonBlank for weighted alias dead-letter targets
+- [#13117](https://github.com/floci-io/floci/pull/13117) Redshift — skip logical multiline CSV headers in `COPY`
+- [#13120](https://github.com/floci-io/floci/pull/13120) Redshift Data — accept the retained workgroup name and ARN
+- [#13163](https://github.com/floci-io/floci/pull/13163) Redshift Data — allow user-created serverless databases
+- [#13179](https://github.com/floci-io/floci/pull/13179) Redshift docs — clarify CSV `COPY` header record counting
+- [#13200](https://github.com/floci-io/floci/pull/13200) CodeDeploy — publish terminal status after deployment metadata
 
 ## 📌 Featured projects
 
@@ -47,8 +48,8 @@ Contributing to [floci-io/floci](https://github.com/floci-io/floci), a local AWS
 💬 Always happy to talk DevOps, cloud platforms and open source.
 
 ## Open-source highlights
-- 11 merged PRs to floci-io/floci (latest #13163); GitHub Pull Shark Bronze and Developer Program member.
-- Open PRs (not merged): Longhorn #2210 and Floci CodeDeploy #13200.
+- 12 merged PRs to floci-io/floci (latest #13200); GitHub Pull Shark Bronze and Developer Program member.
+- Open PRs (not merged): Longhorn #2210, Azure Functions Core Tools #6378 and Azure DevOps CLI #1549.
 
 ## 🎉 Release milestone
 
