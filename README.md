@@ -2,7 +2,7 @@
 
 Production background in Microsoft Azure, Azure Integration and .NET enterprise integration, now building and automating cloud platforms across Azure and AWS. I like turning manual, error-prone processes into repeatable automation — CI/CD, Infrastructure as Code, containers and observability — and learning in public through open source.
 
-- 🔭 Currently: **IT Analyst @ TCS** — Azure & AWS DevOps, cloud migrations and platform reliability
+- 🔭 Currently: **IT Analyst @ Johnson&nbsp;Controls** — Azure & AWS DevOps, cloud migrations and platform reliability
 - 🌱 Learning in public: contributing to **Floci**, the open-source local AWS emulator
 - 📫 LinkedIn: https://www.linkedin.com/in/subhasis-n-278524190/
 
