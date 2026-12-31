@@ -49,3 +49,7 @@ Contributing to [floci-io/floci](https://github.com/floci-io/floci), a local AWS
 ## Open-source highlights
 - 11 merged PRs to floci-io/floci (latest #13163); GitHub Pull Shark Bronze and Developer Program member.
 - Open PRs (not merged): Longhorn #2210 and Floci CodeDeploy #13200.
+
+## 🎉 Release milestone
+
+- **Floci 2.8.0 (Dec 2026)** — listed as a New Contributor; my first contribution (PR #13003) shipped in the release. [Release notes](https://github.com/floci-io/floci/releases/tag/2.8.0)
