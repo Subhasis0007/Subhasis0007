@@ -16,7 +16,7 @@ Production background in Microsoft Azure, Azure Integration and .NET enterprise 
 
 **Languages / OS:** PowerShell · Bash · Python · YAML · Linux · Windows Server
 
-## 🌱 Open Source — Floci (16 merged PRs)
+## 🌱 Open Source — Floci (17 merged PRs)
 
 Contributing to [floci-io/floci](https://github.com/floci-io/floci), a local AWS emulator. Merged work includes:
 
@@ -36,6 +36,7 @@ Contributing to [floci-io/floci](https://github.com/floci-io/floci), a local AWS
 - [#13223](https://github.com/floci-io/floci/pull/13223) Redshift — frame multiline JSON COPY records with error tolerance
 - [#13297](https://github.com/floci-io/floci/pull/13297) SageMaker — forward endpoint container logs to CloudWatch
 - [#13315](https://github.com/floci-io/floci/pull/13315) Redshift Data — preserve explicit transactions during AUTO_COMMIT batches
+- [#13381](https://github.com/floci-io/floci/pull/13381) Redshift — support simple hash-prefixed temporary table names (`CREATE TEMP TABLE #stage`)
 
 ## 📌 Featured projects
 
@@ -53,7 +54,7 @@ Contributing to [floci-io/floci](https://github.com/floci-io/floci), a local AWS
 
 ## Open-source highlights
 
-- 16 merged PRs to floci-io/floci (latest #13315 Redshift Data explicit transactions in AUTO_COMMIT batches); GitHub Pull Shark Bronze and Developer Program member.
+- 17 merged PRs to floci-io/floci (latest #13381 Redshift hash-prefixed temporary table names); GitHub Pull Shark Bronze and Developer Program member.
 - Open PRs (not merged): Longhorn #2210, Azure Functions Core Tools #6378 and Azure DevOps CLI #1549.
 
 ## 🎉 Release milestone
